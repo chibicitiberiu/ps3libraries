@@ -2,7 +2,7 @@
 # libxml2-2.9.12.sh by Naomi Peori (naomi@peori.ca)
 
 ## Download the source code.
-wget http://xmlsoft.org/download/libxml2-2.9.12.tar.gz -O libxml2.tar.gz
+wget https://gitlab.gnome.org/GNOME/libxml2/-/archive/v2.9.12/libxml2-v2.9.12.tar.gz -O libxml2.tar.gz
 
 ## Download an up-to-date config.guess and config.sub
 if [ ! -f config.guess ]; then wget http://git.savannah.gnu.org/cgit/config.git/plain/config.guess; fi
