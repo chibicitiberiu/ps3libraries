@@ -2,7 +2,7 @@
 # libvorbis-1.3.2.sh by Naomi Peori (naomi@peori.ca)
 
 ## Download the source code.
-wget http://downloads.xiph.org/releases/vorbis/libvorbis-1.3.2.tar.gz
+wget https://downloads.xiph.org/releases/vorbis/libvorbis-1.3.2.tar.gz
 
 ## Download an up-to-date config.guess and config.sub
 if [ ! -f config.guess ]; then wget http://git.savannah.gnu.org/cgit/config.git/plain/config.guess; fi

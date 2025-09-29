@@ -2,7 +2,7 @@
 # cairo-1.10.0.sh by Naomi Peori (naomi@peori.ca)
 
 ## Download the source code.
-wget http://cairographics.org/releases/cairo-1.10.0.tar.gz
+wget https://www.cairographics.org/releases/cairo-1.10.0.tar.gz
 
 ## Download an up-to-date config.guess and config.sub
 if [ ! -f config.guess ]; then wget http://git.savannah.gnu.org/cgit/config.git/plain/config.guess; fi

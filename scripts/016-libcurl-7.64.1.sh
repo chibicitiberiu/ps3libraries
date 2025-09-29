@@ -4,7 +4,7 @@
 
 VERSION=7.64.1
 ## Download the source code.
-wget http://curl.haxx.se/download/curl-${VERSION}.tar.gz
+wget https://curl.se/download/curl-${VERSION}.tar.gz
 
 ## Download an up-to-date config.guess and config.sub
 if [ ! -f config.guess ]; then wget http://git.savannah.gnu.org/cgit/config.git/plain/config.guess; fi
